@@ -1,0 +1,132 @@
+/* PALETA DE GOMICAN */
+:root {
+    --rosa: #fcd7d7;
+    --marron: #c2a68c;
+    --marron-oscuro: #a17953;
+    --crema: #d8a87b;
+    --texto: #4a3f35;
+    --blanco: #ffebeb;
+    --shadow: rgba(0, 0, 0, 0.08);
+}
+
+/* TIPOGRAFÍA & BASE */
+body {
+    font-family: "Poppins", sans-serif;
+    margin: 0;
+    background: var(--crema);
+    color: var(--texto);
+    line-height: 1.5;
+}
+
+h1, h2, h3 {
+    color: var(--marron-oscuro);
+}
+
+section {
+    padding: 70px 20px;
+}
+
+.container {
+    max-width: 1100px;
+    margin: auto;
+    text-align: center;
+}
+
+/* HERO */
+.hero {
+    background: url('https://images.unsplash.com/photo-1558788353-f76d92427f16?auto=format&fit=crop&w=1600&q=80') center/cover no-repeat;
+    height: 80vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 0 20px;
+}
+
+.hero-content {
+    background: rgba(255, 255, 255, 0.75);
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 4px 20px var(--shadow);
+}
+
+.hero h1 {
+    font-size: 2.8rem;
+}
+
+/* SECCIONES */
+.light {
+    background: var(--blanco);
+    border-top: 3px solid var(--marron);
+    border-bottom: 3px solid var(--marron);
+}
+
+/* GRID BENEFICIOS */
+.grid-3 {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+}
+
+.card {
+    background: var(--blanco);
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px var(--shadow);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+/* BOTONES */
+.btn {
+    background: var(--marron-oscuro);
+    color: var(--blanco);
+    padding: 12px 28px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: var(--marron);
+}
+
+/* REDES SOCIALES */
+.social-links a {
+    display: inline-block;
+    margin: 10px 15px;
+    padding: 10px 20px;
+    background: var(--rosa);
+    color: var(--texto);
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.social-links a:hover {
+    background: var(--marron);
+    color: var(--blanco);
+}
+
+/* FOOTER */
+.footer {
+    background: var(--marron-oscuro);
+    color: var(--blanco);
+    padding: 20px;
+    text-align: center;
+}
+
+@media (max-width: 768px) {
+    .hero h1 {
+        font-size: 2rem;
+    }
+
+    .hero-content {
+        padding: 25px;
+    }
+}
